@@ -1,0 +1,5 @@
+g++ demo.cpp -o demo
+.\demo
+
+or use 
+.\a.exe
